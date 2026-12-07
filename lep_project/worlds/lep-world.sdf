@@ -1,0 +1,266 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <world name="empty">
+    <physics name="1ms" type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <scene>
+      <ambient>0.4 0.4 0.4 1</ambient>
+      <background>0.7 0.7 0.7 1</background>
+      <shadows>true</shadows>
+    </scene>
+    <light name="sun" type="directional">
+      <pose>0 0 10 0 0 0</pose>
+      <cast_shadows>true</cast_shadows>
+      <direction>-0.5 0.1 -0.9</direction>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+    </light>
+    <include>
+      <uri>model://aruco_00</uri>
+      <name>aruco_00</name>
+      <pose>-6.000 -6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_01</uri>
+      <name>aruco_01</name>
+      <pose>-4.000 -6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_02</uri>
+      <name>aruco_02</name>
+      <pose>-2.000 -6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_03</uri>
+      <name>aruco_03</name>
+      <pose>0.000 -6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_04</uri>
+      <name>aruco_04</name>
+      <pose>2.000 -6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_05</uri>
+      <name>aruco_05</name>
+      <pose>4.000 -6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_06</uri>
+      <name>aruco_06</name>
+      <pose>6.000 -6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_07</uri>
+      <name>aruco_07</name>
+      <pose>-6.000 -4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_08</uri>
+      <name>aruco_08</name>
+      <pose>-4.000 -4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_09</uri>
+      <name>aruco_09</name>
+      <pose>-2.000 -4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_10</uri>
+      <name>aruco_10</name>
+      <pose>0.000 -4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_11</uri>
+      <name>aruco_11</name>
+      <pose>2.000 -4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_12</uri>
+      <name>aruco_12</name>
+      <pose>4.000 -4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_13</uri>
+      <name>aruco_13</name>
+      <pose>6.000 -4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_14</uri>
+      <name>aruco_14</name>
+      <pose>-6.000 -2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_15</uri>
+      <name>aruco_15</name>
+      <pose>-4.000 -2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_16</uri>
+      <name>aruco_16</name>
+      <pose>-2.000 -2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_17</uri>
+      <name>aruco_17</name>
+      <pose>0.000 -2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_18</uri>
+      <name>aruco_18</name>
+      <pose>2.000 -2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_19</uri>
+      <name>aruco_19</name>
+      <pose>4.000 -2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_20</uri>
+      <name>aruco_20</name>
+      <pose>6.000 -2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_21</uri>
+      <name>aruco_21</name>
+      <pose>-6.000 0.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_22</uri>
+      <name>aruco_22</name>
+      <pose>-4.000 0.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_23</uri>
+      <name>aruco_23</name>
+      <pose>-2.000 0.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_24</uri>
+      <name>aruco_24</name>
+      <pose>0.000 0.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_25</uri>
+      <name>aruco_25</name>
+      <pose>2.000 0.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_26</uri>
+      <name>aruco_26</name>
+      <pose>4.000 0.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_27</uri>
+      <name>aruco_27</name>
+      <pose>6.000 0.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_28</uri>
+      <name>aruco_28</name>
+      <pose>-6.000 2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_29</uri>
+      <name>aruco_29</name>
+      <pose>-4.000 2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_30</uri>
+      <name>aruco_30</name>
+      <pose>-2.000 2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_31</uri>
+      <name>aruco_31</name>
+      <pose>0.000 2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_32</uri>
+      <name>aruco_32</name>
+      <pose>2.000 2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_33</uri>
+      <name>aruco_33</name>
+      <pose>4.000 2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_34</uri>
+      <name>aruco_34</name>
+      <pose>6.000 2.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_35</uri>
+      <name>aruco_35</name>
+      <pose>-6.000 4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_36</uri>
+      <name>aruco_36</name>
+      <pose>-4.000 4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_37</uri>
+      <name>aruco_37</name>
+      <pose>-2.000 4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_38</uri>
+      <name>aruco_38</name>
+      <pose>0.000 4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_39</uri>
+      <name>aruco_39</name>
+      <pose>2.000 4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_40</uri>
+      <name>aruco_40</name>
+      <pose>4.000 4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_41</uri>
+      <name>aruco_41</name>
+      <pose>6.000 4.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_42</uri>
+      <name>aruco_42</name>
+      <pose>-6.000 6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_43</uri>
+      <name>aruco_43</name>
+      <pose>-4.000 6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_44</uri>
+      <name>aruco_44</name>
+      <pose>-2.000 6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_45</uri>
+      <name>aruco_45</name>
+      <pose>0.000 6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_46</uri>
+      <name>aruco_46</name>
+      <pose>2.000 6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_47</uri>
+      <name>aruco_47</name>
+      <pose>4.000 6.000 0 0 0 0.000</pose>
+    </include>
+    <include>
+      <uri>model://aruco_48</uri>
+      <name>aruco_48</name>
+      <pose>6.000 6.000 0 0 0 0.000</pose>
+    </include>
+  </world>
+</sdf>

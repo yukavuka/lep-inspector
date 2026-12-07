@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <model name="aruco_15">
+    <static>true</static>
+    <link name="link">
+      <visual name="marker_visual">
+        <pose>0 0 0.003 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>0.5 0.5</size>
+          </plane>
+        </geometry>
+        <material>
+          <pbr>
+            <metal>
+              <albedo_map>model://aruco_15/materials/textures/aruco_15.png</albedo_map>
+              <roughness>1.0</roughness>
+            </metal>
+          </pbr>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
